@@ -11,7 +11,9 @@ export default async function InvoicesTable({
   query: string;
   currentPage: number;
 }) {
+  console.log('Fetching invoices with query:', query, 'and page:', currentPage);
   const invoices = await fetchFilteredInvoices(query, currentPage);
+  console.log('Invoices fetched:', invoices);
 
   return (
     <div className="mt-6 flow-root">
